@@ -117,3 +117,4 @@ print(left_join_df)
 
 # Fechar conexão
 conn.close()
+
